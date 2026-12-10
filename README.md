@@ -59,7 +59,7 @@ and a phase where the agents share no protocol and must evolve one.
 
 Run:
 
-    python3 channel.py --nbytes 16 --trials 100,50,25 --core-s 2 --core-r 2
+    python3 channel.py --nbytes 16 --trials 100,50,25 --core-s 2 --core-r 2 --reps 1
     python3 channel.py --nbytes 16 --trials 100,50 --core-s 2 --core-r 2 --reps 3
 
 MIT licensed.
